@@ -1,0 +1,4 @@
+interface:
+  display_name: "本地互动课"
+  short_description: "在本地网页中边学边试，根据你的回答调整讲解和实验，随时续学"
+  default_prompt: "用 $learn-local 帮我开始或继续一节本地互动课。"
